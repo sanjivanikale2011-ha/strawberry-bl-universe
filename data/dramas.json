@@ -1,0 +1,966 @@
+{
+  "schemaVersion": 3,
+  "status": "mixed",
+  "notice": "Fictional demo records are interface examples only and are not real-world drama information. Real records must show their verification state and information sources.",
+  "dramas": [
+    {
+      "id": "demo-moonlit-delivery",
+      "recordType": "fictional-demo",
+      "blClassification": "bl",
+      "titles": {
+        "original": {
+          "text": "Moonlit Delivery",
+          "language": null
+        },
+        "alternate": []
+      },
+      "synopsis": "A night-shift courier keeps finding reasons to take the long way home—with a certain star-gazing regular.",
+      "countryCodes": [
+        "TH"
+      ],
+      "genres": [
+        "romance",
+        "slow-burn",
+        "found-family"
+      ],
+      "cast": [],
+      "productionCompanies": [],
+      "releaseDates": {
+        "start": null,
+        "end": null
+      },
+      "episodeCount": null,
+      "airingStatus": "unknown",
+      "officialViewingLinks": [],
+      "poster": {
+        "url": null,
+        "imageCredit": null
+      },
+      "externalIds": [],
+      "verification": {
+        "status": "not-applicable",
+        "sources": [],
+        "verifiedAt": null
+      },
+      "lastUpdated": null,
+      "dataProvider": "Strawberry fictional demo data",
+      "fictionalDisclosure": "Fictional preview concept; not a real drama. Its country and genre tags are illustrative, not verified production information.",
+      "artworkTheme": "rose"
+    },
+    {
+      "id": "demo-space-between-us",
+      "recordType": "fictional-demo",
+      "blClassification": "bl",
+      "titles": {
+        "original": {
+          "text": "The Space Between Us",
+          "language": null
+        },
+        "alternate": []
+      },
+      "synopsis": "Two former debate partners reunite years later, with plenty left unsaid and one very inconvenient shared project.",
+      "countryCodes": [
+        "KR"
+      ],
+      "genres": [
+        "romance",
+        "drama",
+        "second-chances",
+        "campus"
+      ],
+      "cast": [],
+      "productionCompanies": [],
+      "releaseDates": {
+        "start": null,
+        "end": null
+      },
+      "episodeCount": null,
+      "airingStatus": "unknown",
+      "officialViewingLinks": [],
+      "poster": {
+        "url": null,
+        "imageCredit": null
+      },
+      "externalIds": [],
+      "verification": {
+        "status": "not-applicable",
+        "sources": [],
+        "verifiedAt": null
+      },
+      "lastUpdated": null,
+      "dataProvider": "Strawberry fictional demo data",
+      "fictionalDisclosure": "Fictional preview concept; not a real drama. Its country and genre tags are illustrative, not verified production information.",
+      "artworkTheme": "lavender"
+    },
+    {
+      "id": "demo-accidentally-yours",
+      "recordType": "fictional-demo",
+      "blClassification": "bl",
+      "titles": {
+        "original": {
+          "text": "Accidentally Yours",
+          "language": null
+        },
+        "alternate": []
+      },
+      "synopsis": "A chaotic apartment mix-up gives a meticulous baker and a delightfully messy musician one month to figure things out.",
+      "countryCodes": [
+        "TW"
+      ],
+      "genres": [
+        "comedy",
+        "romance",
+        "roommates",
+        "feel-good"
+      ],
+      "cast": [],
+      "productionCompanies": [],
+      "releaseDates": {
+        "start": null,
+        "end": null
+      },
+      "episodeCount": null,
+      "airingStatus": "unknown",
+      "officialViewingLinks": [],
+      "poster": {
+        "url": null,
+        "imageCredit": null
+      },
+      "externalIds": [],
+      "verification": {
+        "status": "not-applicable",
+        "sources": [],
+        "verifiedAt": null
+      },
+      "lastUpdated": null,
+      "dataProvider": "Strawberry fictional demo data",
+      "fictionalDisclosure": "Fictional preview concept; not a real drama. Its country and genre tags are illustrative, not verified production information.",
+      "artworkTheme": "peach"
+    },
+    {
+      "id": "demo-little-more-summer",
+      "recordType": "fictional-demo",
+      "blClassification": "bl",
+      "titles": {
+        "original": {
+          "text": "A Little More Summer",
+          "language": null
+        },
+        "alternate": []
+      },
+      "synopsis": "A quiet seaside summer, an old camera, and the boy next door who makes every ordinary day feel golden.",
+      "countryCodes": [
+        "JP"
+      ],
+      "genres": [
+        "romance",
+        "coming-of-age",
+        "first-love"
+      ],
+      "cast": [],
+      "productionCompanies": [],
+      "releaseDates": {
+        "start": null,
+        "end": null
+      },
+      "episodeCount": null,
+      "airingStatus": "unknown",
+      "officialViewingLinks": [],
+      "poster": {
+        "url": null,
+        "imageCredit": null
+      },
+      "externalIds": [],
+      "verification": {
+        "status": "not-applicable",
+        "sources": [],
+        "verifiedAt": null
+      },
+      "lastUpdated": null,
+      "dataProvider": "Strawberry fictional demo data",
+      "fictionalDisclosure": "Fictional preview concept; not a real drama. Its country and genre tags are illustrative, not verified production information.",
+      "artworkTheme": "sky"
+    },
+    {
+      "id": "real-we-are-2024",
+      "recordType": "real",
+      "blClassification": "bl",
+      "titles": {
+        "original": {
+          "text": "We Are คือเรารักกัน",
+          "language": "th"
+        },
+        "alternate": [
+          {
+            "text": "We Are",
+            "language": "en"
+          }
+        ]
+      },
+      "synopsis": "University friends navigate campus life and romantic relationships in a 2024 Thai boys' love series.",
+      "countryCodes": [
+        "TH"
+      ],
+      "genres": [
+        "romance",
+        "drama",
+        "campus"
+      ],
+      "cast": [],
+      "productionCompanies": [],
+      "releaseDates": {
+        "start": "2024-04-03",
+        "end": null
+      },
+      "episodeCount": null,
+      "airingStatus": "unknown",
+      "officialViewingLinks": [
+        {
+          "platform": "GMMTV OFFICIAL YouTube",
+          "url": "https://www.youtube.com/watch?v=-8hwU9CdDhI",
+          "isOfficial": true
+        }
+      ],
+      "poster": {
+        "url": null,
+        "imageCredit": null
+      },
+      "externalIds": [],
+      "verification": {
+        "status": "pending",
+        "sources": [
+          {
+            "label": "GMMTV OFFICIAL - We Are Episode 1",
+            "url": "https://www.youtube.com/watch?v=-8hwU9CdDhI"
+          },
+          {
+            "label": "GMMTV OFFICIAL - We Are Episode 16 behind-the-scenes",
+            "url": "https://www.youtube.com/watch?v=HLOvKar9RDk"
+          }
+        ],
+        "verifiedAt": null
+      },
+      "lastUpdated": "2026-12-09",
+      "dataProvider": "GMMTV official YouTube channel and research notes",
+      "artworkTheme": "rose"
+    },
+    {
+      "id": "real-unknown-2024",
+      "recordType": "real",
+      "blClassification": "bl",
+      "titles": {
+        "original": {
+          "text": "關於未知的我們",
+          "language": null
+        },
+        "alternate": [
+          {
+            "text": "Unknown",
+            "language": "en"
+          }
+        ]
+      },
+      "synopsis": "A young man raising his siblings faces an emotional conflict when his adopted younger brother confesses romantic feelings for him.",
+      "countryCodes": [
+        "TW"
+      ],
+      "genres": [
+        "romance",
+        "drama"
+      ],
+      "cast": [
+        {
+          "name": "Chris Chiu",
+          "role": null,
+          "character": "魏謙"
+        },
+        {
+          "name": "Kurt Huang",
+          "role": null,
+          "character": "魏之遠"
+        },
+        {
+          "name": "Tammy Lin",
+          "role": null,
+          "character": "魏離離"
+        },
+        {
+          "name": "Kim Jae Hoon",
+          "role": null,
+          "character": "譚宇"
+        }
+      ],
+      "productionCompanies": [],
+      "releaseDates": {
+        "start": null,
+        "end": null
+      },
+      "episodeCount": 12,
+      "airingStatus": "unknown",
+      "officialViewingLinks": [
+        {
+          "platform": "Viki",
+          "url": "https://www.viki.com/tv/40478c-unknown?locale=zt",
+          "isOfficial": true
+        }
+      ],
+      "poster": {
+        "url": null,
+        "imageCredit": null
+      },
+      "externalIds": [],
+      "verification": {
+        "status": "pending",
+        "sources": [
+          {
+            "label": "Viki - Unknown localized listing",
+            "url": "https://www.viki.com/tv/40478c-unknown?locale=zt"
+          }
+        ],
+        "verifiedAt": null
+      },
+      "lastUpdated": "2026-12-09",
+      "dataProvider": "Viki localized listing and research notes",
+      "artworkTheme": "lavender"
+    },
+    {
+      "id": "real-first-note-of-love-2024",
+      "recordType": "real",
+      "blClassification": "bl",
+      "titles": {
+        "original": {
+          "text": "彈一場完美戀愛",
+          "language": "zh"
+        },
+        "alternate": [
+          {
+            "text": "First Note of Love",
+            "language": "en"
+          }
+        ]
+      },
+      "synopsis": "A gifted young musician joins the singer of a former band in a musical journey of grief, anxiety and first love.",
+      "countryCodes": [
+        "TW"
+      ],
+      "genres": [
+        "romance",
+        "drama"
+      ],
+      "cast": [
+        {
+          "name": "Charles Tu",
+          "role": null,
+          "character": "Neil"
+        },
+        {
+          "name": "Michael Chang",
+          "role": null,
+          "character": "Sea"
+        },
+        {
+          "name": "Jame Kasama Kranjanawattana",
+          "role": null,
+          "character": null
+        },
+        {
+          "name": "Tim Liu",
+          "role": null,
+          "character": null
+        },
+        {
+          "name": "Kaia Lee",
+          "role": null,
+          "character": null
+        },
+        {
+          "name": "TAIYO",
+          "role": null,
+          "character": null
+        },
+        {
+          "name": "Ying Hung Lee",
+          "role": null,
+          "character": null
+        },
+        {
+          "name": "Amanda Liu",
+          "role": null,
+          "character": null
+        }
+      ],
+      "productionCompanies": [
+        {
+          "name": "GagaOOLala",
+          "countryCode": null
+        },
+        {
+          "name": "GOL Studios",
+          "countryCode": null
+        }
+      ],
+      "releaseDates": {
+        "start": null,
+        "end": null
+      },
+      "episodeCount": 12,
+      "airingStatus": "unknown",
+      "officialViewingLinks": [
+        {
+          "platform": "GagaOOLala",
+          "url": "https://www.gagaoolala.com/en/videos/4617/first-note-of-love-2024",
+          "isOfficial": true
+        }
+      ],
+      "poster": {
+        "url": null,
+        "imageCredit": null
+      },
+      "externalIds": [],
+      "verification": {
+        "status": "pending",
+        "sources": [
+          {
+            "label": "TAICCA - First Note of Love profile",
+            "url": "https://pavilion.taicca.tw/portfolio-item/first-note-of-love-2/"
+          },
+          {
+            "label": "GagaOOLala - First Note of Love",
+            "url": "https://www.gagaoolala.com/en/videos/4617/first-note-of-love-2024"
+          },
+          {
+            "label": "Portico Media - First Note of Love press release",
+            "url": "https://www.porticomediacenter.com/press-releases/en/20241104"
+          }
+        ],
+        "verifiedAt": null
+      },
+      "lastUpdated": "2026-12-09",
+      "dataProvider": "TAICCA, GagaOOLala and Portico Media official sources",
+      "artworkTheme": "peach"
+    },
+    {
+      "id": "real-at-2500-in-akasaka-2024",
+      "recordType": "real",
+      "blClassification": "bl",
+      "titles": {
+        "original": {
+          "text": "２５時、赤坂で",
+          "language": "ja"
+        },
+        "alternate": [
+          {
+            "text": "At 25:00, in Akasaka",
+            "language": "en"
+          }
+        ]
+      },
+      "synopsis": "A rookie actor enters a fictional relationship with a popular senior co-star while filming a boys' love drama.",
+      "countryCodes": [
+        "JP"
+      ],
+      "genres": [
+        "romance",
+        "drama",
+        "workplace"
+      ],
+      "cast": [
+        {
+          "name": "Taisuke Niihara",
+          "role": null,
+          "character": "Yuki Shirasaki"
+        },
+        {
+          "name": "Kiita Komagine",
+          "role": null,
+          "character": "Asami Hayama"
+        }
+      ],
+      "productionCompanies": [
+        {
+          "name": "TV Tokyo",
+          "countryCode": "JP"
+        },
+        {
+          "name": "The icon",
+          "countryCode": "JP"
+        }
+      ],
+      "releaseDates": {
+        "start": "2024-04-18",
+        "end": "2024-06-20"
+      },
+      "episodeCount": 10,
+      "airingStatus": "completed",
+      "officialViewingLinks": [
+        {
+          "platform": "TV Tokyo",
+          "url": "https://www.tv-tokyo.co.jp/25jiakasakade/intro/",
+          "isOfficial": true
+        },
+        {
+          "platform": "GagaOOLala",
+          "url": "https://www.gagaoolala.com/en/videos/4450/at-2500-in-akasaka-2024",
+          "isOfficial": true
+        }
+      ],
+      "poster": {
+        "url": null,
+        "imageCredit": null
+      },
+      "externalIds": [],
+      "verification": {
+        "status": "pending",
+        "sources": [
+          {
+            "label": "TV Tokyo - At 25:00, in Akasaka introduction",
+            "url": "https://www.tv-tokyo.co.jp/25jiakasakade/intro/"
+          },
+          {
+            "label": "TV Tokyo - At 25:00, in Akasaka cast",
+            "url": "https://www.tv-tokyo.co.jp/25jiakasakade/cast/"
+          },
+          {
+            "label": "GagaOOLala and TV Tokyo press release",
+            "url": "https://www.prnewswire.com/news-releases/groundbreaking-at-2500-in-akasaka-marks-first-international-boys-love-co-production-by-tv-tokyo-and-gagaoolala-302117769.html"
+          }
+        ],
+        "verifiedAt": null
+      },
+      "lastUpdated": "2026-12-09",
+      "dataProvider": "TV Tokyo, GagaOOLala and Portico Media official sources",
+      "artworkTheme": "sky"
+    },
+    {
+      "id": "real-seoul-blues-2024",
+      "recordType": "real",
+      "blClassification": "bl",
+      "titles": {
+        "original": {
+          "text": "Seoul Blues",
+          "language": null
+        },
+        "alternate": []
+      },
+      "synopsis": "A 2024 South Korean boys' love web drama presented by SUKFILM in twelve main-series episodes.",
+      "countryCodes": [
+        "KR"
+      ],
+      "genres": [
+        "romance",
+        "drama"
+      ],
+      "cast": [],
+      "productionCompanies": [
+        {
+          "name": "SUKFILM",
+          "countryCode": "KR"
+        }
+      ],
+      "releaseDates": {
+        "start": null,
+        "end": null
+      },
+      "episodeCount": 12,
+      "airingStatus": "unknown",
+      "officialViewingLinks": [
+        {
+          "platform": "SUKFILM YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLRPOzTWfz2CuZVzm8iRuAnNxpMT5yZzCg",
+          "isOfficial": true
+        }
+      ],
+      "poster": {
+        "url": null,
+        "imageCredit": null
+      },
+      "externalIds": [],
+      "verification": {
+        "status": "pending",
+        "sources": [
+          {
+            "label": "SUKFILM official website",
+            "url": "https://sukfilm.co.kr/"
+          },
+          {
+            "label": "SUKFILM official - Seoul Blues Episode 1",
+            "url": "https://www.youtube.com/watch?v=Gifl0imgkAk"
+          },
+          {
+            "label": "SUKFILM official - Seoul Blues playlist",
+            "url": "https://www.youtube.com/playlist?list=PLRPOzTWfz2CuZVzm8iRuAnNxpMT5yZzCg"
+          }
+        ],
+        "verifiedAt": null
+      },
+      "lastUpdated": "2026-12-09",
+      "dataProvider": "SUKFILM official website and YouTube channel",
+      "artworkTheme": "lavender"
+    },
+    {
+      "id": "real-boys-in-love-2025",
+      "recordType": "real",
+      "blClassification": "bl",
+      "titles": {
+        "original": {
+          "text": "เปิดเทอมใหม่ หัวใจหัดรัก",
+          "language": "th"
+        },
+        "alternate": [
+          {
+            "text": "Boys in Love",
+            "language": "en"
+          }
+        ]
+      },
+      "synopsis": "Four high-school students navigate first love and the complicated feelings of a new school term.",
+      "countryCodes": [
+        "TH"
+      ],
+      "genres": [
+        "romance",
+        "drama",
+        "campus"
+      ],
+      "cast": [
+        {
+          "name": "Luke Peemsan Sotangkur",
+          "role": null,
+          "character": "Kit"
+        },
+        {
+          "name": "Mick Metas Opas-iamkajorn",
+          "role": null,
+          "character": "Shane"
+        },
+        {
+          "name": "Chokun Puttipong Jitbut",
+          "role": null,
+          "character": "Kim"
+        },
+        {
+          "name": "Aston Ratiphat Luengvoraphan",
+          "role": null,
+          "character": "Mon"
+        }
+      ],
+      "productionCompanies": [],
+      "releaseDates": {
+        "start": "2025-04-20",
+        "end": null
+      },
+      "episodeCount": 12,
+      "airingStatus": "completed",
+      "officialViewingLinks": [
+        {
+          "platform": "iQIYI",
+          "url": "https://www.iq.com/album/boys-in-love-2025-o27kiuh4vh?lang=en_us",
+          "isOfficial": true,
+          "availableInCountries": [],
+          "languageCodes": [
+            "th",
+            "en"
+          ]
+        }
+      ],
+      "poster": {
+        "url": null,
+        "imageCredit": null
+      },
+      "externalIds": [],
+      "verification": {
+        "status": "pending",
+        "sources": [
+          {
+            "label": "GMMTV OFFICIAL - Boys in Love official trailer",
+            "url": "https://www.youtube.com/watch?v=eA-2je47h1M"
+          },
+          {
+            "label": "GMMTV OFFICIAL - Boys in Love Episode 1",
+            "url": "https://www.youtube.com/watch?v=qUGbwUQ5jeQ"
+          },
+          {
+            "label": "iQIYI - Boys in Love series listing",
+            "url": "https://www.iq.com/album/boys-in-love-2025-o27kiuh4vh?lang=en_us"
+          }
+        ],
+        "verifiedAt": null
+      },
+      "lastUpdated": "2026-12-11",
+      "dataProvider": "GMMTV official channel and iQIYI official series listing",
+      "artworkTheme": "rose"
+    },
+    {
+      "id": "real-secret-relationships-2025",
+      "recordType": "real",
+      "blClassification": "bl",
+      "titles": {
+        "original": {
+          "text": "비밀 사이",
+          "language": "ko"
+        },
+        "alternate": [
+          {
+            "text": "Secret Relationships",
+            "language": "en"
+          },
+          {
+            "text": "Secret Relationship",
+            "language": "en"
+          }
+        ]
+      },
+      "synopsis": "Office worker Jung Da-on finds his carefully managed life complicated by shifting feelings and tangled relationships with three men around him.",
+      "countryCodes": [
+        "KR"
+      ],
+      "genres": [
+        "romance",
+        "drama",
+        "workplace"
+      ],
+      "cast": [
+        {
+          "name": "Kim Jun-seo",
+          "role": null,
+          "character": "Jung Da-on"
+        },
+        {
+          "name": "Cha Sun-hyung",
+          "role": null,
+          "character": "Ju Seong-hyeon"
+        },
+        {
+          "name": "Cha Jung-woo",
+          "role": null,
+          "character": "Kim Su-hyeon"
+        },
+        {
+          "name": "Kim Ho-young",
+          "role": null,
+          "character": "Sin Jae-min"
+        }
+      ],
+      "productionCompanies": [],
+      "releaseDates": {
+        "start": "2025-02-27",
+        "end": "2025-03-21"
+      },
+      "episodeCount": 8,
+      "airingStatus": "completed",
+      "officialViewingLinks": [
+        {
+          "platform": "GagaOOLala",
+          "url": "https://www.gagaoolala.com/en/videos/5149/secret-relationships-2025",
+          "isOfficial": true,
+          "availableInCountries": [],
+          "languageCodes": [
+            "ko",
+            "en"
+          ]
+        }
+      ],
+      "poster": {
+        "url": null,
+        "imageCredit": null
+      },
+      "externalIds": [],
+      "verification": {
+        "status": "pending",
+        "sources": [
+          {
+            "label": "GagaOOLala - Secret Relationships official listing",
+            "url": "https://www.gagaoolala.com/en/videos/5149/secret-relationships-2025"
+          },
+          {
+            "label": "Apple TV - Secret Relationships series information",
+            "url": "https://tv.apple.com/kr/show/secret-relationships/umc.cmc.rvat0iax33mq613yzz3yemfc?l=en"
+          },
+          {
+            "label": "The Korea Herald - Secret Relationships adaptation report",
+            "url": "https://www.koreaherald.com/article/10431147"
+          }
+        ],
+        "verifiedAt": null
+      },
+      "lastUpdated": "2026-12-11",
+      "dataProvider": "GagaOOLala, Apple TV and The Korea Herald",
+      "artworkTheme": "lavender"
+    },
+    {
+      "id": "real-promise-of-the-soul-2025",
+      "recordType": "real",
+      "blClassification": "bl",
+      "titles": {
+        "original": {
+          "text": "靈魂約定",
+          "language": "zh"
+        },
+        "alternate": [
+          {
+            "text": "The Promise of the Soul",
+            "language": "en"
+          }
+        ]
+      },
+      "synopsis": "After an unexpected body-swap, an older man experiences life in his grandson's youthful body, including campus life and an unexpected romance.",
+      "countryCodes": [
+        "TW"
+      ],
+      "genres": [
+        "romance",
+        "fantasy",
+        "comedy",
+        "campus"
+      ],
+      "cast": [
+        {
+          "name": "Martin Wong",
+          "role": null,
+          "character": null
+        },
+        {
+          "name": "Kenji Fan",
+          "role": null,
+          "character": null
+        }
+      ],
+      "productionCompanies": [],
+      "releaseDates": {
+        "start": null,
+        "end": null
+      },
+      "episodeCount": 12,
+      "airingStatus": "unknown",
+      "officialViewingLinks": [
+        {
+          "platform": "GagaOOLala",
+          "url": "https://www.gagaoolala.com/en/videos/5417/the-promise-of-the-soul-2025",
+          "isOfficial": true,
+          "availableInCountries": [],
+          "languageCodes": [
+            "zh",
+            "en"
+          ]
+        }
+      ],
+      "poster": {
+        "url": null,
+        "imageCredit": null
+      },
+      "externalIds": [],
+      "verification": {
+        "status": "pending",
+        "sources": [
+          {
+            "label": "TAICCA - The Promise of the Soul industry profile",
+            "url": "https://pavilion.taicca.tw/portfolio-item/the-promise-of-the-soul/"
+          },
+          {
+            "label": "GagaOOLala - The Promise of the Soul official listing",
+            "url": "https://www.gagaoolala.com/en/videos/5417/the-promise-of-the-soul-2025"
+          }
+        ],
+        "verifiedAt": null
+      },
+      "lastUpdated": "2026-12-11",
+      "dataProvider": "TAICCA and GagaOOLala official listings",
+      "artworkTheme": "peach"
+    },
+    {
+      "id": "real-at-2500-in-akasaka-season-2-2025",
+      "recordType": "real",
+      "blClassification": "bl",
+      "titles": {
+        "original": {
+          "text": "２５時、赤坂で Season２",
+          "language": "ja"
+        },
+        "alternate": [
+          {
+            "text": "At 25:00, in Akasaka Season 2",
+            "language": "en"
+          }
+        ]
+      },
+      "synopsis": "Actors Asami Hayama and Yuki Shirasaki continue their relationship while navigating new professional challenges in the entertainment industry.",
+      "countryCodes": [
+        "JP"
+      ],
+      "genres": [
+        "romance",
+        "drama",
+        "workplace"
+      ],
+      "cast": [
+        {
+          "name": "Kiita Komagine",
+          "role": null,
+          "character": "Asami Hayama"
+        },
+        {
+          "name": "Taisuke Niihara",
+          "role": null,
+          "character": "Yuki Shirasaki"
+        },
+        {
+          "name": "Takuma Usa",
+          "role": null,
+          "character": "Hajime Sakuma"
+        },
+        {
+          "name": "Shoma Nagumo",
+          "role": null,
+          "character": "Kazuma Yamase"
+        }
+      ],
+      "productionCompanies": [
+        {
+          "name": "TV Tokyo",
+          "countryCode": "JP"
+        },
+        {
+          "name": "The icon",
+          "countryCode": "JP"
+        }
+      ],
+      "releaseDates": {
+        "start": "2025-10-01",
+        "end": "2025-12-03"
+      },
+      "episodeCount": 10,
+      "airingStatus": "completed",
+      "officialViewingLinks": [],
+      "poster": {
+        "url": null,
+        "imageCredit": null
+      },
+      "externalIds": [],
+      "verification": {
+        "status": "pending",
+        "sources": [
+          {
+            "label": "TV Tokyo - At 25:00, in Akasaka Season 2 official series page",
+            "url": "https://www.tv-tokyo.co.jp/25jiakasakade2/"
+          },
+          {
+            "label": "TV Tokyo - Season 2 official cast page",
+            "url": "https://www.tv-tokyo.co.jp/25jiakasakade2/cast/"
+          },
+          {
+            "label": "TV Tokyo - Season 2 final episode information",
+            "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202512/27993_202512032500.html"
+          },
+          {
+            "label": "TV Tokyo official shop - Season 2 DVD details and episode count",
+            "url": "https://shop.tv-tokyo.co.jp/shop/g/gDBS113654/"
+          }
+        ],
+        "verifiedAt": null
+      },
+      "lastUpdated": "2026-12-11",
+      "dataProvider": "TV Tokyo official website and TV Tokyo official shop",
+      "artworkTheme": "sky"
+    }
+  ]
+}

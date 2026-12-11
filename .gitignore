@@ -1,0 +1,31 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+
+# SQLite databases and backups
+server/db/*.sqlite
+server/db/*.sqlite-shm
+server/db/*.sqlite-wal
+
+# Local recovery and backup files
+index-before-country-redesign.html
+script-before-country-redesign.js
+script.js.damaged-backup-20261209
+script.js.recovered-candidate.js
+script.js.zero-byte-backup-20261209
+# Unused duplicate catalogue in project root
+/dramas.json
+# Local data backups
+data/*backup*
+data/*.phase-*-backup-*
+
+# Unreviewed catalogue drafts
+data/drafts/

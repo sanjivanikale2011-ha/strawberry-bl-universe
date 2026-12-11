@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "genres": [
+    { "id": "action", "name": "Action", "group": "genre" },
+    { "id": "adventure", "name": "Adventure", "group": "genre" },
+    { "id": "campus", "name": "Campus", "group": "setting" },
+    { "id": "comedy", "name": "Comedy", "group": "genre" },
+    { "id": "coming-of-age", "name": "Coming of age", "group": "trope" },
+    { "id": "crime", "name": "Crime", "group": "genre" },
+    { "id": "drama", "name": "Drama", "group": "genre" },
+    { "id": "fantasy", "name": "Fantasy", "group": "genre" },
+    { "id": "feel-good", "name": "Feel-good", "group": "tone" },
+    { "id": "first-love", "name": "First love", "group": "trope" },
+    { "id": "found-family", "name": "Found family", "group": "trope" },
+    { "id": "historical", "name": "Historical", "group": "genre" },
+    { "id": "horror", "name": "Horror", "group": "genre" },
+    { "id": "mystery", "name": "Mystery", "group": "genre" },
+    { "id": "romance", "name": "Romance", "group": "genre" },
+    { "id": "roommates", "name": "Roommates", "group": "trope" },
+    { "id": "science-fiction", "name": "Science fiction", "group": "genre" },
+    { "id": "second-chances", "name": "Second chances", "group": "trope" },
+    { "id": "slice-of-life", "name": "Slice of life", "group": "genre" },
+    { "id": "slow-burn", "name": "Slow burn", "group": "trope" },
+    { "id": "sports", "name": "Sports", "group": "genre" },
+    { "id": "supernatural", "name": "Supernatural", "group": "genre" },
+    { "id": "thriller", "name": "Thriller", "group": "genre" },
+    { "id": "workplace", "name": "Workplace", "group": "setting" },
+    { "id": "youth", "name": "Youth", "group": "setting" }
+  ]
+}

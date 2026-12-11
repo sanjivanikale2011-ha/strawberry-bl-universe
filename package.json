@@ -1,0 +1,14 @@
+{
+  "name": "strawberry-bl-universe",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "validate:data": "node scripts/validate-data.js",
+    "import:data": "node server/db/import-json.js",
+    "start": "node server/index.js",
+    "start:dev": "node --watch server/index.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

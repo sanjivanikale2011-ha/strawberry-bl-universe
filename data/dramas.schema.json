@@ -1,0 +1,290 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "STRAWBERRY drama catalogue",
+  "description": "Schema for the local STRAWBERRY drama data set. Country and genre references are checked by scripts/validate-data.js.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "status", "notice", "dramas"],
+  "properties": {
+    "schemaVersion": { "const": 3 },
+    "status": { "enum": ["demo-only", "real-only", "mixed"] },
+    "notice": { "type": "string", "minLength": 1 },
+    "dramas": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/drama" }
+    }
+  },
+  "$defs": {
+    "title": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "language": { "type": ["string", "null"], "minLength": 1 }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "url"],
+      "properties": {
+        "label": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" }
+      }
+    },
+    "imageCredit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["attribution", "sourceUrl", "license"],
+      "properties": {
+        "attribution": { "type": "string", "minLength": 1 },
+        "sourceUrl": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "license": { "type": "string", "minLength": 1 }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "sources", "verifiedAt"],
+      "properties": {
+        "status": { "enum": ["pending", "verified", "rejected", "not-applicable"] },
+        "sources": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/source" }
+        },
+        "verifiedAt": { "type": ["string", "null"], "format": "date" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "status": { "const": "pending" } } },
+          "then": { "properties": { "verifiedAt": { "type": "null" } } }
+        },
+        {
+          "if": {
+            "properties": { "status": { "enum": ["verified", "rejected"] } }
+          },
+          "then": {
+            "properties": {
+              "verifiedAt": { "type": "string", "format": "date" },
+              "sources": { "minItems": 1 }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "status": { "const": "not-applicable" } } },
+          "then": {
+            "properties": {
+              "verifiedAt": { "type": "null" },
+              "sources": { "maxItems": 0 }
+            }
+          }
+        }
+      ]
+    },
+    "castMember": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "role": { "type": ["string", "null"] },
+        "character": { "type": ["string", "null"] }
+      }
+    },
+    "productionCompany": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "countryCode": { "type": ["string", "null"], "pattern": "^[A-Z]{2}$" }
+      }
+    },
+    "viewingLink": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["platform", "url", "isOfficial"],
+      "properties": {
+        "platform": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "isOfficial": { "const": true },
+        "availableInCountries": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[A-Z]{2}$" }
+        },
+        "languageCodes": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "externalId": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["provider", "id"],
+      "properties": {
+        "provider": { "type": "string", "minLength": 1 },
+        "id": { "type": "string", "minLength": 1 },
+        "url": {
+          "anyOf": [
+            { "type": "null" },
+            { "type": "string", "format": "uri", "pattern": "^https://" }
+          ]
+        }
+      }
+    },
+    "drama": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "recordType",
+        "blClassification",
+        "titles",
+        "synopsis",
+        "countryCodes",
+        "genres",
+        "cast",
+        "productionCompanies",
+        "releaseDates",
+        "episodeCount",
+        "airingStatus",
+        "officialViewingLinks",
+        "poster",
+        "externalIds",
+        "verification",
+        "lastUpdated",
+        "dataProvider",
+        "artworkTheme"
+      ],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+        "recordType": { "enum": ["fictional-demo", "real"] },
+        "blClassification": {
+          "enum": ["bl", "bromance", "bl-adjacent", "not-bl", "unknown"]
+        },
+        "titles": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["original", "alternate"],
+          "properties": {
+            "original": { "$ref": "#/$defs/title" },
+            "alternate": {
+              "type": "array",
+              "items": { "$ref": "#/$defs/title" }
+            }
+          }
+        },
+        "synopsis": { "type": "string", "minLength": 1 },
+        "countryCodes": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[A-Z]{2}$" }
+        },
+        "genres": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" }
+        },
+        "cast": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/castMember" }
+        },
+        "productionCompanies": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/productionCompany" }
+        },
+        "releaseDates": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["start", "end"],
+          "properties": {
+            "start": { "type": ["string", "null"], "format": "date" },
+            "end": { "type": ["string", "null"], "format": "date" }
+          }
+        },
+        "episodeCount": { "type": ["integer", "null"], "minimum": 1 },
+        "airingStatus": { "enum": ["airing", "upcoming", "completed", "unknown"] },
+        "officialViewingLinks": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/viewingLink" }
+        },
+        "poster": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["url", "imageCredit"],
+          "properties": {
+            "url": {
+              "anyOf": [
+                { "type": "null" },
+                { "type": "string", "format": "uri", "pattern": "^https://" }
+              ]
+            },
+            "imageCredit": {
+              "anyOf": [
+                { "type": "null" },
+                { "$ref": "#/$defs/imageCredit" }
+              ]
+            }
+          },
+          "allOf": [
+            {
+              "if": { "properties": { "url": { "type": "null" } } },
+              "then": { "properties": { "imageCredit": { "type": "null" } } }
+            },
+            {
+              "if": { "properties": { "url": { "type": "string" } } },
+              "then": { "properties": { "imageCredit": { "$ref": "#/$defs/imageCredit" } } }
+            }
+          ]
+        },
+        "externalIds": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/externalId" }
+        },
+        "verification": { "$ref": "#/$defs/verification" },
+        "lastUpdated": { "type": ["string", "null"], "format": "date" },
+        "dataProvider": { "type": "string", "minLength": 1 },
+        "fictionalDisclosure": { "type": "string", "minLength": 1 },
+        "artworkTheme": { "enum": ["rose", "lavender", "peach", "sky"] }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": { "recordType": { "const": "fictional-demo" } },
+            "required": ["recordType"]
+          },
+          "then": {
+            "required": ["fictionalDisclosure"],
+            "properties": {
+              "verification": {
+                "properties": { "status": { "const": "not-applicable" } }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": { "recordType": { "const": "real" } },
+            "required": ["recordType"]
+          },
+          "then": {
+            "properties": {
+              "verification": {
+                "properties": {
+                  "status": { "enum": ["pending", "verified", "rejected"] }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
